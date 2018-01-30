@@ -8,5 +8,9 @@ _iiiiiii_
 > hello world
 > good bye
 
+~ hello world ~
+-[ ] check1
+-[x] check2
+
 ***
 aaaaa
